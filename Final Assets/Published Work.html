@@ -3,6 +3,7 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -10,78 +11,122 @@
 
     <link rel="stylesheet" href="stylesheet.css">
 
+    <!-- Published Work Page Styling -->
     <style>
+
+        /* Bold Current Navigation Page */
         .navbar ul li:first-child {
             font-weight: bold;
         }
 
+        /* General Link Styling */
         a {
             color: black;
             text-decoration: none;
             font-size: 16px;
         }
 
+        /* Link Hover  */
         a:hover {
             color: rgb(253, 2, 90);
             font-weight: bold;
             cursor: pointer;
         }
+
+        /* Published Work List */
+        .published-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Spacing Between Published Works */
+        .published-list li {
+            margin-bottom: 16px;
+        }
+
     </style>
+
 </head>
 
 <body>
 
+    <!-- Navigation Bar -->
     <nav class="navbar">
 
         <div class="logo">
             <a href="../Final Website.html">
-                <img src="../Final Assets/Image Assets/Logo.jpg" alt="Mely Kornfeld Logo">
+                <img src="../Final Assets/Image Assets/Logo.jpg"
+                     alt="Mely Kornfeld Logo">
             </a>
         </div>
 
+        <!-- Navigation Links -->
         <ul>
-            <li>Published Work</li>
-            <li><a href="https://tellittothedog.substack.com/" target="_blank">Blog</a></li>
-            <li><a href="About.html">About</a></li>
+            <li aria-current="page">Published Work</li>
+
+            <li>
+                <a href="https://tellittothedog.substack.com/"
+                   target="_blank" >Blog</a>
+            </li>
+
+            <li>
+                <a href="About.html">About</a>
+            </li>
         </ul>
 
     </nav>
 
+    <!--  Published Work Content -->
     <main class="published-work">
 
         <br>
 
-        <p>
-            <a href="Punisher Reading.html">Stag (read @ Punisher)</a>
-        </p>
+        <!-- Published Writing and Projects List -->
+        <ul class="published-list">
 
-        <p>
-            <a href="A Wrinkle From the Sun.html" target="_blank">"Wrinkle From the Sun"</a>
-        </p>
+            <li>
+                <a href="Punisher Reading.html">
+                    Stag (read @ Punisher)
+                </a>
+            </li>
 
-        <p>
-            <a href="https://utpmag.com/project/clara-lee" target="_blank">
-                Interview for Un-Titled Project
-            </a>
-        </p>
+            <li>
+                <a href="A Wrinkle From the Sun.html" target="_blank">
+                    "Wrinkle From the Sun"
+                </a>
+            </li>
 
-        <p>
-            <a href="https://digitalcollections.wesleyan.edu/Documents/Detail/the-road-at-the-end-of-the-world-how-the-cross-country-road-trip-creates-the-american-psyche/549633" target="_blank">
-                ROAD TRIP MANIA...
-                <em>**undergraduate senior thesis that might become something one day, as they all say....</em>
-            </a>
-        </p>
+            <li>
+                <a href="https://utpmag.com/project/clara-lee"
+                   target="_blank" rel="noopener noreferrer">
+                    Interview for Un-Titled Project
+                </a>
+            </li>
 
+            <li>
+                <a href="https://digitalcollections.wesleyan.edu/Documents/Detail/the-road-at-the-end-of-the-world-how-the-cross-country-road-trip-creates-the-american-psyche/549633"
+                   target="_blank" rel="noopener noreferrer">
+                    ROAD TRIP MANIA...
+                    <em>**undergraduate senior thesis that might become something one day, as they all say....</em>
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Spacing  -->
         <br>
         <br>
         <br>
 
+        <!-- More projects coming soon -->
         <p>
             <em>more projects coming soon...</em>
         </p>
 
     </main>
 
+    <!-- Logo Ticker Footer -->
     <footer class="logo-footer">
 
         <div class="ticker-track">
@@ -123,4 +168,5 @@
     </footer>
 
 </body>
+
 </html>

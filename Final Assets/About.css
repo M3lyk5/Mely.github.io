@@ -1,5 +1,5 @@
-
 /* About Page Navigation Styles */
+
 .navbar ul li:last-child {
     font-weight: bold;
 } 
@@ -92,8 +92,10 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     font-weight: bold;
       cursor: pointer;}
    
-      /* Responsiveness */
-      /*Tablet Styles*/
+ /* Responsiveness */
+
+ /*Tablet Styles*/
+
       @media screen and (max-width: 1024px) {
 
     .accordion {
@@ -104,7 +106,9 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
         font-size: 0.93rem;
     }
 }
+
 /*Mobile Styles*/
+
 @media screen and (max-width: 600px) {
 
     .accordion details {

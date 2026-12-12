@@ -1,5 +1,5 @@
-
 /* Punisher Reading Article Styles */
+
 * {
   box-sizing: border-box;
 }
@@ -60,6 +60,7 @@ body {
 }
 
 /* Back to Published Work button styles */
+
 a { color: #1a1a1a;
   text-decoration: none;
   font-weight: 600; }
@@ -67,8 +68,10 @@ a { color: #1a1a1a;
     font-weight: bold;
       cursor: pointer;}
 
-      /* Responsiveness */
-      /*Tablet Styles*/
+ /* Responsiveness */
+
+ /*Tablet Styles*/
+
       @media screen and (max-width: 1024px) {
 
   .page {
@@ -82,6 +85,7 @@ a { color: #1a1a1a;
 }
 
 /*Mobile Styles*/
+
 @media screen and (max-width: 600px) {
 
   .page {

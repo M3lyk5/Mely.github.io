@@ -1,7 +1,8 @@
 
 /* General Styles */
 
-*{box-sizing: border-box;
+*{
+    box-sizing: border-box;
 }
 img {
   max-width: 100%;
@@ -9,7 +10,7 @@ img {
 }
 
 body {
-  font-family: Times New Roman, Times, serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: 0.95rem;
   font-weight: 400;
   letter-spacing: 0.015em;
@@ -21,7 +22,6 @@ body {
 
 .logo,
 .navbar ul li a,
-.navbar ul li a:hover,
 strong {
   font-weight: 400;
 }

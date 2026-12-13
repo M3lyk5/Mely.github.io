@@ -40,7 +40,7 @@ strong {
     display: flex;
     align-items: center;
     color: rgb(253, 2, 90) !important;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 400;
 }
 
@@ -62,7 +62,7 @@ strong {
 .navbar ul li a {
     color: black;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 20px;
 }
 
 .navbar ul li a:hover {
